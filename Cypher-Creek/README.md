@@ -246,9 +246,7 @@ The runner's insecure design provided the final privilege-escalation path.
 Cypher-Creek/
 │
 ├── README.md
-├── Cypher_Creek_TryHackMe_Writeup.pdf
-└── scripts/
-    └── rce.py
+└── Cypher_Creek_TryHackMe_Writeup.pdf
 ```
 
 ## Disclaimer
