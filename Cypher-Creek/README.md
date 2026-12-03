@@ -240,15 +240,6 @@ The runner's insecure design provided the final privilege-escalation path.
 7. Never execute user-controlled scripts through privileged processes.
 8. Restrict ownership and permissions on maintenance directories.
 
-## Repository Structure
-
-```text
-Cypher-Creek/
-│
-├── README.md
-└── Cypher_Creek_TryHackMe_Writeup.pdf
-```
-
 ## Disclaimer
 
 This repository documents an authorized TryHackMe training environment.
